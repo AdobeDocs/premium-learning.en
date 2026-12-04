@@ -36,5 +36,5 @@ autotag-review: '2026-10-28T16:28:39.221Z'
         - [Prepare for a live instructor course](/help/main-guide/live-instructor-course-readiness/course-preparation/prepare-for-live-instructor-course.md)
         - [Join a live instructor course session](/help/main-guide/live-instructor-course-readiness/course-preparation/join-live-instructor-course-session.md)
     - System requirements {#lic-system-requirements}
-        - [Live instructor course system requirements](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
+        - [System requirements for live courses](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
         - [Additional system requirements by solution](/help/main-guide/live-instructor-course-readiness/system-requirements/additional-system-requirements-by-solution.md)

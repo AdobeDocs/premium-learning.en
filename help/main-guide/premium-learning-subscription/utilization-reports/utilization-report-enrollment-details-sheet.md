@@ -42,4 +42,4 @@ A quick reference for reading the "Enrollment Details" tab of your Learning Util
 - Each row = one course enrollment, not one learner. A learner with 3 courses appears 3 times.
 - Self-paced rows will always show blanks for Class Delivery Status, Attendance, Class Start/End, and Timezone — those columns only apply to live sessions.
 
-**Question not listed here? [Contact us](https://adobe.service-now.com/adls?category=9).**
+**Question not listed here?** [Contact us](https://experienceleague.adobe.com/support/v2/en/open-case).

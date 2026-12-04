@@ -61,14 +61,14 @@ If you are missing a calendar invite, or unable to join from the personalized li
 
 ## I'm having issues playing an on-demand video (it won't load, player is stuck, a module is missing, etc.). What do I do?
 
-If you've tried clearing your browser cache with no success, please [contact us](https://adobe.service-now.com/adls?category=6) with a screenshot, on-demand course title, and description of your issue.
+If you've tried clearing your browser cache with no success, please [contact us](https://experienceleague.adobe.com/support/v2/en/open-case) with a screenshot, on-demand course title, and description of your issue.
 
 ## I'm having issues with my sandbox environment.
 
-If your sandbox environment has completed provisioning but you're running into access issues, [contact our Environments Support team](https://adobe.service-now.com/adls?category=26).
+If your sandbox environment has completed provisioning but you're running into access issues, [contact our Environments Support team](https://experienceleague.adobe.com/support/v2/en/open-case).
 
 ## Email Deliverability Tips
 
 Learning emails and calendar invites are sent from [plsnore@adobe.com](mailto:plsnore@adobe.com) (no-reply address). To ensure you receive important updates, add this email address to your contacts or safe sender list. If you think you've missed an email, please check your spam or junk folder, as well as any filtered inbox tabs (such as the **[!UICONTROL Other]** tab in Outlook).
 
-Question not listed here? [Contact us](https://adobe.service-now.com/adls?category=6).
+**Question not listed here?** [Contact us](https://experienceleague.adobe.com/support/v2/en/open-case).
