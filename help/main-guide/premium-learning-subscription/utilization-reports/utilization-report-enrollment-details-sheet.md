@@ -1,6 +1,7 @@
 ---
 title: Understanding Your Enrollment Details Sheet
 description: Learn how to interpret the fields in the Enrollment Details sheet of your Learning Utilization Report.
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
@@ -42,4 +43,4 @@ A quick reference for reading the "Enrollment Details" tab of your Learning Util
 - Each row = one course enrollment, not one learner. A learner with 3 courses appears 3 times.
 - Self-paced rows will always show blanks for Class Delivery Status, Attendance, Class Start/End, and Timezone — those columns only apply to live sessions.
 
-**Question not listed here? [Contact us](https://adobe.service-now.com/adls?category=9).**
+**Question not listed here?** [Contact us](https://experienceleague.adobe.com/support/v2/en/open-case).

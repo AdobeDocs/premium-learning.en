@@ -1,6 +1,7 @@
 ---
 title: System requirements for cohort live sessions
 description: Prepare for cohort live sessions with Adobe Connect setup guidance, hardware and software requirements, and technical support resources.
+hold: true 
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
@@ -48,5 +49,4 @@ You'll find your personalized virtual meeting room link in your calendar invite.
 >
 >Do not log in. Please simply test that you can access the link in your browser without your company's network blocking it. You may see the message "your Adobe ID is not linked to your Adobe Experience Cloud solution accounts," which is expected. The link is not intended for learners to access anything in advance of class. On the first day of class, your instructor will provide the credentials to log in.
 
-
-
+**Question not listed here?** [Contact us](https://experienceleague.adobe.com/support/v2/en/open-case).

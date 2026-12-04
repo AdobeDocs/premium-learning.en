@@ -1,6 +1,7 @@
 ---
 user-guide-title: Premium Learning Help Center
 user-guide-description: Find answers about Premium Learning, including subscription benefits and renewal, cohort and live instructor course preparation, system requirements, rescheduling and cancellations, and technical support.
+hold: true
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -36,5 +37,5 @@ autotag-review: '2026-10-28T16:28:39.221Z'
         - [Prepare for a live instructor course](/help/main-guide/live-instructor-course-readiness/course-preparation/prepare-for-live-instructor-course.md)
         - [Join a live instructor course session](/help/main-guide/live-instructor-course-readiness/course-preparation/join-live-instructor-course-session.md)
     - System requirements {#lic-system-requirements}
-        - [Live instructor course system requirements](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
+        - [System requirements for live courses](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
         - [Additional system requirements by solution](/help/main-guide/live-instructor-course-readiness/system-requirements/additional-system-requirements-by-solution.md)

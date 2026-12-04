@@ -1,6 +1,7 @@
 ---
-title: Live instructor course system requirements
+title: System requirements for live courses
 description: Learn about the Adobe Connect, hardware, and software requirements for live instructor courses. Check your system before class starts.
+hold: true
 autotag-review: '2026-10-12T16:22:56.996Z'
 TQID: 'https://experienceleague.adobe.com/voxnxb196Od3hppzO-R9oY-iciTyHc-x6myezUvsAME'
 product_v2:
@@ -8,7 +9,7 @@ product_v2:
     internal-label: Premium Learning
 ---
 
-# Live instructor course system requirements
+# System requirements for live courses
 
 ## Be ready with Adobe Connect
 
@@ -43,3 +44,5 @@ Additional Resources:
 >[!NOTE]
 >
 >Do not log in. Please simply test that you can access the link in your browser without your company network blocking it. You may see "your Adobe ID is not linked to your Adobe Experience Cloud solution accounts" message, which is expected. The links are not intended for learners to access anything in advance until you arrive at class. On the first day of class, your instructor will provide the credentials to log in.
+
+**Question not listed here?** [Contact us](https://experienceleague.adobe.com/support/v2/en/open-case).

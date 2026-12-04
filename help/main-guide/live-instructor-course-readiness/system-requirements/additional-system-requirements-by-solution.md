@@ -1,6 +1,7 @@
 ---
 title: Additional system requirements by solution
 description: Review the additional system requirements for select solutions.
+hold: true
 autotag-review: '2026-10-12T16:22:41.915Z'
 TQID: 'https://experienceleague.adobe.com/EBrmc-CFkCnw6k2MS692tpo8c29vbhgKOWfe-sEfwHQ'
 product_v2:
@@ -52,3 +53,5 @@ We recommend downloading and installing these Chrome extensions:
 
 * [Adobe Experience Platform Debugger](https://experienceleague.adobe.com/en/docs/experience-platform/debugger/home)
 * [Adobe Target Visual Experience Composer](https://chromewebstore.google.com/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca?pli=1)
+
+**Question not listed here?** [Contact us](https://experienceleague.adobe.com/support/v2/en/open-case).

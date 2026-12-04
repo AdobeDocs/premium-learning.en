@@ -1,6 +1,7 @@
 ---
 title: Join a live instructor course session
 description: Learn how to join your live instructor course session on the scheduled day of class, including backup steps if your calendar invite is missing.
+hold: true
 autotag-review: '2026-10-12T16:21:58.724Z'
 TQID: 'https://experienceleague.adobe.com/1iGMDIZ1LrAEqlmWxQrDm74csQvBSInkVcjP2-PmkpI'
 product_v2:
@@ -28,3 +29,5 @@ If you are missing a calendar invite, or you cannot join from the personalized l
    >[!NOTE]
    >
    >The meeting room becomes available 15 minutes before the start time.
+
+**Question not listed here?** [Contact us](https://experienceleague.adobe.com/support/v2/en/open-case).
