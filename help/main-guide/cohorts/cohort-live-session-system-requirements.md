@@ -1,6 +1,7 @@
 ---
 title: System requirements for cohort live sessions
 description: Prepare for cohort live sessions with Adobe Connect setup guidance, hardware and software requirements, and technical support resources.
+hold: true 
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning

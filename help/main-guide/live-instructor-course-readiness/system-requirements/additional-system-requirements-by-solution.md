@@ -1,6 +1,7 @@
 ---
 title: Additional system requirements by solution
 description: Review the additional system requirements for select solutions.
+hold: true
 autotag-review: '2026-10-12T16:22:41.915Z'
 TQID: 'https://experienceleague.adobe.com/EBrmc-CFkCnw6k2MS692tpo8c29vbhgKOWfe-sEfwHQ'
 product_v2:

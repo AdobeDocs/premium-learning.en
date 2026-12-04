@@ -1,6 +1,7 @@
 ---
 title: Cohort support
 description: Learn how to find missing cohort calendar invites, launch live sessions from My Learning, and get help with sandbox environment and Adobe Connect issues.
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning

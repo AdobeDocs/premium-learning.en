@@ -1,6 +1,7 @@
 ---
 title: Utilization Report Overview
 description: Learn about Premium Learning Subscription utilization reports, including report access, available historical data, and changes from previous reports.
+hold: true
 autotag-review: '2026-10-19T15:42:56.241Z'
 TQID: 'https://experienceleague.adobe.com/DKaonydya8AzyNltcvU-gTpn8HmWIrt8mN0hDZTqZwM'
 product_v2:

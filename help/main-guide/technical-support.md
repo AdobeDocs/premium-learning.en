@@ -1,6 +1,7 @@
 ---
 title: Running into a technical issue while accessing training
 description: Learn about the steps and support resources for training access issues, Adobe Connect performance problems, meeting room access, on-demand content playback, and sandbox environments.
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
