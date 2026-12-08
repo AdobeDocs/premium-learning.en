@@ -1,7 +1,6 @@
 ---
 title: Reschedule and Cancellation Policies
 description: Learn how to cancel or reschedule a cohort or course enrollment. Review the policies that apply before you unenroll.
-hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
