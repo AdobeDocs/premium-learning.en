@@ -1,7 +1,6 @@
 ---
 title: Understanding Your Enrollment Details Sheet
 description: Learn how to interpret the fields in the Enrollment Details sheet of your Learning Utilization Report.
-hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning

@@ -1,7 +1,6 @@
 ---
 title: Join a live instructor course session
 description: Learn how to join your live instructor course session on the scheduled day of class, including backup steps if your calendar invite is missing.
-hold: true
 autotag-review: '2026-10-12T16:21:58.724Z'
 TQID: 'https://experienceleague.adobe.com/1iGMDIZ1LrAEqlmWxQrDm74csQvBSInkVcjP2-PmkpI'
 product_v2:

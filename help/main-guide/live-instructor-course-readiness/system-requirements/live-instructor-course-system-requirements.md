@@ -1,7 +1,6 @@
 ---
 title: System requirements for live courses
 description: Learn about the Adobe Connect, hardware, and software requirements for live instructor courses. Check your system before class starts.
-hold: true
 autotag-review: '2026-10-12T16:22:56.996Z'
 TQID: 'https://experienceleague.adobe.com/voxnxb196Od3hppzO-R9oY-iciTyHc-x6myezUvsAME'
 product_v2:
