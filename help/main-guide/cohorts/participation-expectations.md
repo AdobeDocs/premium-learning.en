@@ -1,6 +1,7 @@
 ---
 title: Participation expectations
 description: Learn about the requirements to complete a cohort. Plan for live sessions, self-paced modules, and the capstone project with peer review.
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning

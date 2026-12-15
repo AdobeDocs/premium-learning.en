@@ -1,6 +1,7 @@
 ---
 title: Prepare for a live instructor course
 description: Learn what to expect after you enroll in a live instructor course. Prepare for a successful training.
+hold: true
 autotag-review: '2026-10-12T16:22:20.051Z'
 TQID: 'https://experienceleague.adobe.com/MwJe7VS4vAKCbTzQHxFIjhSehGxtNEvkg7amzkF8ZtU'
 product_v2:
