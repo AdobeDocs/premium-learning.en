@@ -20,6 +20,6 @@ Cohort completion required learners to complete at least 75% of each activity ty
 
 ### Beginning January 2027
 
-Cohort completion will be determined by successful completion of the Capstone Challenge. Learners are still expected to complete all weekly activities, including live sessions, self-paced modules, quizzes, and assessments. Each component is intentionally designed to build the knowledge and skills needed to succeed in the Capstone Challenge and maximize the value of the cohort experience.
+Cohort completion will be determined by **successful completion of the Capstone Challenge**. Learners are still expected to complete all weekly activities, including live sessions, self-paced modules, quizzes, and assessments. Each component is intentionally designed to build the knowledge and skills needed to succeed in the Capstone Challenge and maximize the value of the cohort experience.
 
-While recordings are available to help learners catch up on missed live sessions, they are encouraged to prioritize live attendance to benefit from real-time instruction, interactive discussions, and opportunities to engage with instructors and peers. 
+While recordings are available to help you catch up on missed live sessions, learners are encouraged to prioritize live attendance to benefit from real-time instruction, interactive discussions, and opportunities to engage with instructors and peers.
