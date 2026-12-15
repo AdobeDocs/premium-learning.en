@@ -1,6 +1,7 @@
 ---
 title: Cohort support
 description: Learn how to find missing cohort calendar invites, launch live sessions from My Learning, and get help with sandbox environment and Adobe Connect issues.
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
@@ -37,7 +38,7 @@ If you are unable to join from the personalized link inside your calendar invite
 
 ## I'm having issues with my environment.
 
-You will be provided access to your sandbox environment on the first day of your cohort. 
+You will be provided access to your sandbox environment 24 hours before your cohort starts.
  
 If you run into any issues with your environment when doing your cohort activities, [contact us](https://experienceleague.adobe.com/support/v2/en/open-case) and provide a detailed description of what you're encountering.
 

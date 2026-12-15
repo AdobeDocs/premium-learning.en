@@ -1,6 +1,7 @@
 ---
 title: Enrollment and Setup
 description: Learn what to expect after cohort enrollment, including confirmation emails, live session invites, pre-work, sandbox access, and discussion board setup.
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
@@ -29,15 +30,15 @@ If you're missing an email, please check your spam or junk folder, and any secon
 
 ## How do I gain access to an environment to use during the cohort?
 
-You will be provided access to a sandbox environment on the first day of your cohort.
+You will be provided with access to a sandbox environment 24 hours before your cohort starts. You'll find it in **[!UICONTROL My Hub]** and **[!UICONTROL My Learning]**.
 
 ## What is a discussion board, and how do I gain access?
 
-Every cohort comes with a **[!UICONTROL discussion board]** — the primary space for you and your cohort to post, share, and support each other, with guidance from your instructor and facilitator throughout the program.
+Every cohort includes a **[!UICONTROL discussion board]** — a dedicated space to connect with fellow learners, ask questions, share reflections, exchange resources, and collaborate throughout the program. Your instructor and facilitator will also participate in discussions, provide guidance, and share important updates and announcements.
 
-The discussion board is for you and your fellow cohort members to connect, collaborate, and grow together. Share your reflections, ask questions, exchange resources, and support one another throughout the program. Your instructor and facilitator will also be checking in—joining conversations, offering guidance, and helping deepen your learning. Make the most of this space by engaging actively and learning from each other!
+You can search discussions to find relevant conversations and resources, receive notifications for replies, and receive email notifications for important cohort-wide announcements.
 
-You will be provided access to your discussion board **on the first day of your cohort.**
+**You will gain access to your discussion board on the first day of your cohort.** We encourage you to participate actively and check the discussion board regularly to stay connected, informed, and engaged throughout your learning experience.
 
 ## How do I join my cohort live sessions? 
 

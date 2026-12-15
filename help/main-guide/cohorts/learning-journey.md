@@ -1,6 +1,7 @@
 ---
 title: Your Learning Journey
 description: Learn how attendance is tracked, how to stay on track with quizzes and the Capstone Challenge, and what to expect at the end of your cohort.
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
@@ -13,22 +14,30 @@ topic_v2:
 
 ## How is attendance tracked for the cohort? 
 
-Attendance is tracked based on participation in the live sessions only. If you're unable to attend a session in real time, watching the recording afterward will not count toward your attendance record. 
+Prior to January 2027, attendance was tracked based on participation in live sessions and at least 75% completion of each activity type within each week. Live attendance counted toward cohort completion requirements, while watching session recordings did not.
 
-## Why is live attendance required? 
+**Beginning January 2027, cohort completion will be determined by successful completion of the Capstone Challenge.** While live attendance will no longer count toward cohort completion, learners are still expected to participate in all weekly learning activities, including live sessions.
 
-Live sessions provide opportunities that recordings can't fully replicate. By attending live, you'll be able to ask questions, participate in discussions, and practice alongside your peers in an interactive environment. We encourage everyone to prioritize attending each session whenever possible. 
+## Why is live attendance important?
+
+Live sessions are an integral part of the cohort learning experience, providing opportunities to engage with your instructor, ask questions, participate in discussions, and practice alongside your peers, including dedicated time to collaborate on the Capstone Challenge with your group.
+
+While recordings are available to help you catch up on missed sessions, we encourage you to prioritize live attendance to stay engaged, build on your learning each week, and set yourself up for success throughout the cohort.
 
 ## How do I stay on track during the cohort? 
 
-Short quizzes are part of each week's self-study modules. These help you check your understanding of the topics and concepts that were covered. 
- 
-Near the end of the cohort, you'll complete a final assessment quiz of about 40 questions to wrap up your learning. 
- 
-You can also track your progress through the completion of the Capstone Challenge project. This group activity gives you the opportunity to apply what you've learned to a real-world scenario. 
+To stay on track, prioritize attending live sessions, completing weekly self-paced modules and quizzes, and actively contributing to your group's Capstone Challenge throughout the cohort.
+
+Short quizzes are included in each week's self-paced modules to help you check your understanding, reinforce key concepts, and identify areas where you may need additional practice. Near the end of the cohort, you'll complete a final assessment of approximately 40 questions to evaluate your overall understanding.
+
+Throughout the cohort, you'll also work with your group on the Capstone Challenge, applying what you've learned to a real-world scenario. Staying engaged with weekly learning activities and making consistent progress with your group will help prepare you for successful completion of the Capstone Challenge and the cohort.
+
+We also encourage you to use the discussion board to ask questions, seek guidance, and stay connected with your instructor, facilitator, and fellow learners.
 
 ## What happens at the end of the cohort? 
 
-The final weeks include a Capstone Challenge to apply your learning and some certification prep time to get you ready for the Adobe certification exam. 
+During the final weeks of the cohort, you and your group will deliver a short presentation on your Capstone Challenge project, showcasing your work and receiving feedback from Adobe instructors and fellow learners.
+
+For cohorts aligned with an Adobe certification, tips and guidance may also be provided to help you prepare for the relevant certification exam.
 
 Cohort completion badges will be available in [My Achievements](https://experienceleague.adobe.com/en/premium/my-achievements). 
