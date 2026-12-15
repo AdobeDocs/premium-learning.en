@@ -9,10 +9,16 @@ topic_v2:
     internal-label: Troubleshooting
 ---
 
-# Participation expectations 
+# Participation expectations
 
-**Live sessions are a core part of the cohort, and attendance is expected twice a week. Attendance is tracked based on live participation only.** These real-time interactive sessions give you the opportunity to engage with Adobe experts, ask questions, participate in discussions, and practice with your peers. While session recordings will be available for review, watching a recording does not count toward your attendance. 
- 
-**Capstone Project & Peer Review are required for completion credit.** Demonstrate mastery through a guided capstone project. Apply your learning to a real-world challenge, then exchange feedback with your peers in structured review sessions. Learners must complete the capstone project to receive cohort completion credit. 
- 
-**Self-Paced Modules & Quizzes are essential to prepare for live sessions and to successfully complete the project.** Learn flexibly, at your own pace, between live sessions. Access asynchronous modules, hands-on labs, and discussion activities to deepen your understanding and apply key concepts in real-world scenarios. 
+## Cohort completion criteria
+
+### Prior to January 2027
+
+Cohort completion required learners to complete at least 75% of each activity type within each week, including live session attendance, self-paced modules, quizzes, assessments, and the Capstone Challenge. Watching live session recordings did not count toward completion requirements.
+
+### Beginning January 2027
+
+Cohort completion will be determined by successful completion of the Capstone Challenge. Learners are still expected to complete all weekly activities, including live sessions, self-paced modules, quizzes, and assessments. Each component is intentionally designed to build the knowledge and skills needed to succeed in the Capstone Challenge and maximize the value of the cohort experience.
+
+While recordings are available to help learners catch up on missed live sessions, they are encouraged to prioritize live attendance to benefit from real-time instruction, interactive discussions, and opportunities to engage with instructors and peers. 

@@ -37,6 +37,16 @@ Email delivery tip:
 
 For customers attending a live instructor course (virtual or in-person), you will be given a sandbox environment for the class duration. Your instructor will provide the instance details and access on the first day of class.
 
+## What are the completion requirements for live instructor courses?
+
+To successfully complete a live instructor-led course, you must attend at least 75% of the scheduled instruction time. For multi-day courses, this requirement applies to each individual day, not the total course duration.
+
+## Will my attendance still count if I leave and rejoin a live instructor course?
+
+Yes. If you need to step away and rejoin a live session, your attendance time will be tracked cumulatively. As long as you attend at least 75% of the scheduled instruction time (each day for multi-day courses), you will meet the completion requirements.
+
+However, we encourage you to set aside dedicated time to attend the course in its entirety. Frequently leaving and rejoining a session can disrupt the learning experience for both you and your fellow learners, and you may miss important instruction, discussions, or hands-on activities.
+
 ## Recommendations for a successful training
 
 * Be on time, and schedule other meetings at other times. Let the instructor know if you must drop for a meeting.
