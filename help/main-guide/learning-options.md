@@ -14,28 +14,28 @@ topic_v2:
 
 # I have a Premium Learning Subscription. What learning options can I access?
 
-## Cohort-based learning
+## Cohorts
 
-Cohort learning blends expert-guided instruction, discussion, and real-world application while fostering shared progression, community, and collaboration over 4 weeks. Engage in real-time learning with Adobe experts and your peers. Learn with self-paced activities and quizzes between live sessions. Demonstrate mastery through a guided capstone project. After successfully completing a cohort, learners will earn a completion badge — and move closer to certification-readiness.
+Build job-ready skills through a four-week guided learning journey that combines expert-led instruction, hands-on practice, and peer collaboration. Plan to spend approximately six hours per week on live sessions, self-paced activities, and quizzes as you learn alongside Adobe experts and fellow learners. Apply your knowledge through the guided Capstone Challenge, earn a badge upon successful completion, and build confidence as you prepare for certification.
 
 Participating in a cohort: [Know Before You Go](/help/main-guide/cohorts/overview.md)
 
 ## Live instructor courses
 
-Our live courses, led by expert instructors, are developed in collaboration with Adobe Experience Cloud product teams. With Premium Learning, our instructors guide you through interactive sessions with hands-on exercises in our product sandboxes. You'll get slides, activity guides, and a completion badge for each course.
+Build practical skills you can apply immediately through live, instructor-led training. These half-day to full-day courses combine expert guidance, demonstrations, hands-on practice, and interactive discussions and Q&A sessions. Complete task-based exercises in product sandboxes, reinforce your learning with course materials and activity guides, and earn a completion badge.
 
 ### Masterclasses 
 
-Take your expertise further with Masterclasses, advanced live learning experiences designed for experienced Adobe users. Skip the basics and dive into intermediate-to-advanced topics through 2–4 hours of interactive, hands-on learning. With small groups of up to 25 participants, you'll benefit from personalized feedback, expert guidance, and practical resources you can apply directly to your work.
+Take your expertise further with Masterclasses, four-hour live learning experiences designed for experienced Adobe users. Explore intermediate-to-advanced product or solution topics through expert-led instruction and hands-on exercises that incorporate best practices and real-world strategies. In groups of up to 25 participants, you’ll benefit from personalized feedback, interactive discussions, and practical insights you can apply directly to your work.
 
 Participating in a live instructor course: [Know Before You Go](live-instructor-course-readiness/overview.md)
 
 ## On-demand courses
 
-Learn on your schedule with courses designed to match our live sessions — at your own pace. Dive deeper with hands-on product exercises in our requestable learning sandboxes, and reinforce your skills with guided activities, course materials, and a completion badge.
+Build and reinforce your skills at your own pace with flexible, self-paced courses featuring expert-led video instruction and interactive learning activities. Apply your knowledge through hands-on product exercises in learning sandboxes available on request, where applicable. Learn anytime, anywhere, with guided activities and course materials, and earn a completion badge. 
 
 ### Spotlights 
 
-Explore focused topics through shorter, self-paced learning experiences. Whether you're being introduced to a new concept or diving into a specific topic, Spotlights offer a flexible way to expand your knowledge without committing to a full-length course. These courses do not include learning sandboxes.
+Build product knowledge with short, focused, self-paced learning experiences lasting 30 minutes or less. Explore a specific feature, concept, or skill through expert-led video instruction. Designed for just-in-time learning, Spotlights help you quickly expand your knowledge. Learning sandboxes are not included.
 
 Question not listed here? [Contact us](https://adobe.service-now.com/adls?category=8).
