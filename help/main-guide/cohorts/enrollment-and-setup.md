@@ -1,7 +1,6 @@
 ---
 title: Enrollment and Setup
 description: Learn what to expect after cohort enrollment, including confirmation emails, live session invites, pre-work, sandbox access, and discussion board setup.
-hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
