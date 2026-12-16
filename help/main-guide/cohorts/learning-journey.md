@@ -1,7 +1,6 @@
 ---
 title: Your Learning Journey
 description: Learn how attendance is tracked, how to stay on track with quizzes and the Capstone Challenge, and what to expect at the end of your cohort.
-hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning

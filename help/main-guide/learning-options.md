@@ -1,7 +1,6 @@
 ---
 title: Explore Premium Learning options
 description: Learn about the cohort, live instructor, and on-demand courses in your Premium Learning Subscription. Find the option that fits your goals.
-hold: true
 autotag-review: '2026-10-12T22:10:10.036Z'
 TQID: 'https://experienceleague.adobe.com/rhBKUtleRIRpWvnzXmw-7gnjlGytkMyl1-Bxc5RHzs4'
 product_v2:

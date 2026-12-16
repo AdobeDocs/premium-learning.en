@@ -1,7 +1,6 @@
 ---
 title: Cohort structure
 description: Learn how the Adobe cohort works, including weekly live sessions, self-paced modules and quizzes, the Capstone Challenge, and the time to plan for.
-hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
